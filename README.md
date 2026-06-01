@@ -4,12 +4,6 @@ A minimal, full-stack task manager built with **React**, **Node/Express**, and *
 
 ---
 
-## Live Links
-
-| Layer | URL |
-|-------|-----|
-| Frontend | _Add your Vercel/Netlify URL here_ |
-| Backend | _Add your Render/Railway URL here (optional)_ |
 
 ---
 
@@ -161,29 +155,6 @@ Frontend runs at `http://localhost:5173`, backend at `http://localhost:5000`.
 
 ---
 
-## Deployment
-
-### Frontend → Vercel (recommended)
-
-1. Push repo to GitHub
-2. Go to [vercel.com](https://vercel.com) → New Project → select repo
-3. Set **Root Directory** to `frontend`
-4. Add env var: `VITE_API_URL=https://your-backend.onrender.com/api`
-5. Deploy
-
-### Backend → Render
-
-1. Go to [render.com](https://render.com) → New Web Service
-2. Connect repo, set **Root Directory** to `backend`
-3. Build command: `npm install`
-4. Start command: `node server.js`
-5. Add env vars: `MONGO_URI`, `JWT_SECRET`, `CLIENT_URL`
-
-### Backend → Railway
-
-1. Go to [railway.app](https://railway.app) → New Project
-2. Deploy from GitHub, set root to `backend`
-3. Add env vars and provision MongoDB plugin
 
 ---
 
@@ -200,12 +171,3 @@ Frontend runs at `http://localhost:5173`, backend at `http://localhost:5000`.
 
 ---
 
-## Tools Used
-
-> **Note:** AI assistance (Claude) was used during development. As per the assignment rules, the backend is therefore implemented and mandatory.
-
----
-
-## Author
-
-Built as part of an intern assignment submission.
